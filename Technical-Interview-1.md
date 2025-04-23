@@ -1,4 +1,4 @@
-# Technical Interview - Entry Level Software Engineer, Simulation
+# Technical Interview - Entry Level Software Engineer
 
 
 ## Question 1
