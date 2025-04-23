@@ -248,15 +248,15 @@ int main() {
 Given that I type in a URL into the address bar and hit enter, describe in as much detail as possible what happens.
 
 ## Question 4
-Describe as many varietys of system memory, from fasted to slowest as you can.
+Describe as many types of system memory, from fastest to slowest, as you can.
 
 Solution:
 ```
-Volitile memory (lost on power-down)
+Volatile memory (lost on power-down)
 - Registers (1 clock cycle)
 - L1-L3 Cache, decreasing speed, increasing capacity as distance from registers increases.
 - RAM
-Non-volitile memory (survives power-cycles)
+Non-volatile memory (survives power-cycles)
 - SSD
 - HDD
 - Tape Drive
