@@ -1,4 +1,4 @@
-# Radiant Technical Interview - Entry Level Software Engineer, Simulation
+# Technical Interview - Entry Level Software Engineer, Simulation
 
 
 ## Question 1
